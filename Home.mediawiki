@@ -1,0 +1,5 @@
+Welcome to the Impostor-language wiki! 
+
+# AmongLauncher.py
+AmongLauncher.py A Python Plugin Used To Edit Among us Tasks.  With Among launcher.py you can create Bot Changes, Custom Messages and Customize Your Server.  However, the Impostor Programming language is Open Source and only uses Python as a Task Build, Build Tool.
+ 
